@@ -27,7 +27,7 @@ npx prisma migrate resolve --rolled-back "Copy_paste_the_migration_folder_name"
 ```
 
 ## Interview Questions
-1. You have a `users` table and a `quiz_attempts` table. Write an SQL query to find the top 5 users by average score, counting only those with at least 3 attempts?
+1. You have a `users` table and a `quiz_attempts` table. Write an SQL query to find the top 5 users by average score, counting only those with at least 3 attempts.<br>
 ==>
 ```sql
 SELECT u.user_id, AVG(q.score) AS avg_score
@@ -39,7 +39,7 @@ ORDER BY avg_score DESC
 LIMIT 5;
 ```
 
-2. How would you rename a column that the live application is using?
+2. How would you rename a column that the live application is using?<br>
 ==>
 I would use the following step-by-step process.
 - Add the new column.
